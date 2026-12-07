@@ -8,8 +8,8 @@
     * { margin: 0; padding: 0; box-sizing: border-box; }
 
     body {
-      background: #0a0a1a;
-      color: #e8e8f0;
+      background: #1b1a18;
+      color: #e9e5dc;
       font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
       display: flex;
       flex-direction: column;
@@ -33,9 +33,9 @@
     }
 
     canvas#board {
-      border: 2px solid rgba(108, 99, 255, 0.3);
+      border: 2px solid rgba(224,149,107, 0.3);
       border-radius: 8px;
-      background: #080818;
+      background: #161513;
       display: block;
     }
 
@@ -57,7 +57,7 @@
     .panel-box h4 {
       font-size: 0.65rem;
       font-weight: 600;
-      color: #9494b8;
+      color: #a19b90;
       letter-spacing: 0.1em;
       text-transform: uppercase;
       margin-bottom: 8px;
@@ -67,7 +67,7 @@
       font-family: 'Space Grotesk', monospace;
       font-size: 1.4rem;
       font-weight: 700;
-      background: linear-gradient(135deg, #6c63ff, #00d2ff);
+      background: #e0956b;
       -webkit-background-clip: text;
       -webkit-text-fill-color: transparent;
       background-clip: text;
@@ -86,7 +86,7 @@
       flex-direction: column;
       align-items: center;
       justify-content: center;
-      background: rgba(10, 10, 26, 0.88);
+      background: rgba(27,26,24, 0.88);
       border-radius: 8px;
       z-index: 10;
       gap: 16px;
@@ -102,26 +102,26 @@
     }
 
     .overlay .gradient-text {
-      background: linear-gradient(135deg, #6c63ff, #00d2ff, #a855f7);
+      background: #e0956b;
       -webkit-background-clip: text;
       -webkit-text-fill-color: transparent;
       background-clip: text;
     }
 
     .overlay p {
-      color: #9494b8;
+      color: #a19b90;
       font-size: 0.85rem;
     }
 
     .overlay .final-score {
       font-size: 1.3rem;
       font-weight: 600;
-      color: #00d2ff;
+      color: #e0956b;
     }
 
     .play-btn {
       padding: 12px 32px;
-      background: linear-gradient(135deg, #6c63ff, #00d2ff);
+      background: #e0956b;
       color: white;
       border: none;
       border-radius: 9999px;
@@ -134,14 +134,14 @@
 
     .play-btn:hover {
       transform: scale(1.05);
-      box-shadow: 0 4px 24px rgba(108, 99, 255, 0.4);
+      box-shadow: 0 4px 24px rgba(224,149,107, 0.4);
     }
 
     .back-link {
       position: fixed;
       top: 20px;
       left: 20px;
-      color: #9494b8;
+      color: #a19b90;
       text-decoration: none;
       font-size: 0.85rem;
       font-weight: 500;
@@ -149,7 +149,7 @@
       z-index: 20;
     }
 
-    .back-link:hover { color: #e8e8f0; }
+    .back-link:hover { color: #e9e5dc; }
 
     /* Mobile touch controls */
     .touch-controls {
@@ -169,10 +169,10 @@
     .touch-btn {
       width: 64px;
       height: 56px;
-      border: 1px solid rgba(108, 99, 255, 0.25);
+      border: 1px solid rgba(224,149,107, 0.25);
       border-radius: 12px;
-      background: rgba(108, 99, 255, 0.08);
-      color: #e8e8f0;
+      background: rgba(224,149,107, 0.08);
+      color: #e9e5dc;
       font-size: 1.4rem;
       display: flex;
       align-items: center;
@@ -183,7 +183,7 @@
     }
 
     .touch-btn:active {
-      background: rgba(108, 99, 255, 0.25);
+      background: rgba(224,149,107, 0.25);
     }
 
     .touch-btn.wide {
@@ -323,12 +323,12 @@
     const BLOCK = 30;
     const COLORS = [
       null,
-      '#00d2ff', // I - cyan
-      '#6c63ff', // J - blue
+      '#e0956b', // I - cyan
+      '#e0956b', // J - blue
       '#ff9f43', // L - orange
       '#ffd32a', // O - yellow
       '#32ff7e', // S - green
-      '#a855f7', // T - purple
+      '#c97a52', // T - purple
       '#ff4757', // Z - red
     ];
 
@@ -524,7 +524,7 @@
 
     function draw() {
       // Background
-      ctx.fillStyle = '#080818';
+      ctx.fillStyle = '#161513';
       ctx.fillRect(0, 0, canvas.width, canvas.height);
 
       // Grid lines

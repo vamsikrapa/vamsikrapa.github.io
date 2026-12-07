@@ -1,29 +1,11 @@
-# Vamsi Krapa — Portfolio
+# vamsikrapa.in
 
-A modern, premium portfolio website built with pure HTML, CSS, and JavaScript. Designed for GitHub Pages deployment.
+Personal site of Vamsi Krapa, project manager in Paris.
 
-## Features
-- Dark theme with gradient accents and glassmorphism
-- Smooth scroll-reveal animations
-- Parallax hero section with floating shapes
-- Typing effect on hero motto
-- Fully responsive (mobile-first)
-- No dependencies — pure vanilla HTML/CSS/JS
+Plain HTML, CSS and a little JavaScript, served by GitHub Pages. No build step: open `index.html` in a browser to preview.
 
-## Sections
-- Hero with CTA buttons
-- About Me with highlights
-- Professional Experience (timeline)
-- Featured Projects
-- Skills & Certifications
-- Education & Research
-- Contact & Social Links
-
-## Deployment (GitHub Pages)
-1. Push this repo to GitHub
-2. Go to **Settings → Pages**
-3. Select the branch (`main`) and root folder
-4. Your site will be live at `https://yourusername.github.io/repo-name/`
-
-## Local Preview
-Simply open `index.html` in your browser — no build step needed.
+- `index.html`: the page
+- `style.css`: styles (light and dark follow the system setting)
+- `script.js`: language switcher, contact form, header highlight
+- `games/`: two small browser games
+- `assets/`: résumé PDF
